@@ -1,0 +1,11 @@
+# Артефакты тестов
+allure-results/
+allure-report/
+.pytest_cache/
+__pycache__/
+*.pyc
+
+# Виртуальное окружение (если используется)
+venv/
+.venv/
+env/
